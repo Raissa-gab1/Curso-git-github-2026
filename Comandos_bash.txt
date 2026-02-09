@@ -1,0 +1,3 @@
+ls  ->  Lista arquivos
+Cd  ->  Move entre diretorios
+pwd  ->  Mostra diretórios de trabalho
