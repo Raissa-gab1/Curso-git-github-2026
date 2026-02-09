@@ -2,3 +2,4 @@ git init . ->   Cria um repositorio git na pasta atual
 git status ->   Mostra o status do trabalho (de cada arquivo)
 git add nome_arquivo - >   Adiciona arquivo para ser comitado
 git commit -m "descrição" ->  Faz commit do que estava para ser commitado
+git log  -> Mostra todos o historico de commites 

@@ -3,3 +3,5 @@ Cd  ->  Move entre diretorios
 pwd  ->  Mostra diretórios de trabalho
 Cat -> Exibe conteúdo do arquivo
 Rm -> Remove arquivo ou diretórios
+rm - rf  -> Remove de forma recursiva e forçada todos os diretórios 
+ 
